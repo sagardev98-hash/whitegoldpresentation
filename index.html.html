@@ -1,0 +1,1274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>White Gold — 2,000 Leads/Week | Digital Marketing Plan 2026</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@300;400;500;600;700&display=swap');
+
+  *{margin:0;padding:0;box-sizing:border-box}
+  :root{
+    --gold:#C8960C;
+    --gold-light:#E8B84B;
+    --gold-pale:#FDF6E3;
+    --dark:#0D0D1A;
+    --dark2:#16162A;
+    --green:#8B0000;
+    --green-light:#F9E8E8;
+    --white:#FFFFFF;
+    --offwhite:#FAF7F2;
+    --gray:#7A7A8C;
+    --lightgray:#E8E4DE;
+    --text:#1A1A2E;
+  }
+
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',sans-serif;background:#F5F0E8;color:var(--text)}
+
+  /* ── NAV ── */
+  .nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(13,17,23,0.96);backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:space-between;padding:0 2rem;height:52px}
+  .nav-brand{display:flex;align-items:center;gap:10px}
+  .nav-logo{width:28px;height:28px;background:var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px;color:var(--dark)}
+  .nav-title{font-size:13px;font-weight:600;color:var(--white);letter-spacing:0.02em}
+  .nav-links{display:flex;gap:1.5rem}
+  .nav-links a{font-size:12px;color:rgba(255,255,255,0.55);text-decoration:none;font-weight:500;transition:color .2s}
+  .nav-links a:hover{color:var(--gold)}
+
+  /* ── SLIDES ── */
+  .slide{min-height:100vh;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden;page-break-after:always}
+
+  /* ── SLIDE 1: COVER ── */
+  .s1{background:var(--dark);color:var(--white)}
+  .s1-bg{position:absolute;inset:0;background:radial-gradient(ellipse at 70% 50%, rgba(200,150,12,0.18) 0%, transparent 60%), radial-gradient(ellipse at 10% 80%, rgba(139,0,0,0.14) 0%, transparent 50%)}
+  .s1-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(200,150,12,0.05) 1px,transparent 1px),linear-gradient(90deg,rgba(200,150,12,0.05) 1px,transparent 1px);background-size:60px 60px}
+  .s1-content{position:relative;z-index:2;padding:5rem 6rem;max-width:900px}
+  .s1-eyebrow{font-size:12px;font-weight:600;letter-spacing:0.15em;color:var(--gold);text-transform:uppercase;margin-bottom:1.5rem;display:flex;align-items:center;gap:0.75rem}
+  .s1-eyebrow::before{content:'';display:block;width:32px;height:1.5px;background:var(--gold)}
+  .s1-headline{font-family:'Playfair Display',serif;font-size:clamp(2.8rem,5vw,4.5rem);font-weight:900;line-height:1.08;margin-bottom:1.5rem}
+  .s1-headline span{color:var(--gold)}
+  .s1-sub{font-size:1.1rem;color:rgba(255,255,255,0.6);line-height:1.7;max-width:560px;margin-bottom:3rem}
+  .s1-pills{display:flex;gap:0.75rem;flex-wrap:wrap}
+  .pill{background:rgba(201,168,76,0.12);border:1px solid rgba(201,168,76,0.3);color:var(--gold-light);font-size:12px;font-weight:600;padding:6px 16px;border-radius:20px;letter-spacing:0.04em}
+  .s1-right{position:absolute;right:5rem;top:50%;transform:translateY(-50%);display:grid;grid-template-columns:1fr 1fr;gap:1rem;z-index:2}
+  .s1-stat{background:rgba(255,255,255,0.05);border:1px solid rgba(201,168,76,0.2);border-radius:16px;padding:1.5rem;text-align:center;min-width:140px}
+  .s1-stat .num{font-family:'Playfair Display',serif;font-size:2.2rem;font-weight:700;color:var(--gold);line-height:1}
+  .s1-stat .lbl{font-size:11px;color:rgba(255,255,255,0.5);margin-top:6px;font-weight:500;letter-spacing:0.04em;text-transform:uppercase}
+
+  /* ── SLIDE 2: EXECUTIVE SUMMARY ── */
+  .s2{background:var(--offwhite);padding:5rem 6rem}
+  .slide-header{margin-bottom:3rem}
+  .slide-number{font-size:11px;font-weight:700;color:var(--gold);letter-spacing:0.2em;text-transform:uppercase;margin-bottom:0.5rem}
+  .slide-title{font-family:'Playfair Display',serif;font-size:2.4rem;font-weight:700;color:var(--dark);line-height:1.2}
+  .slide-title span{color:var(--green)}
+  .kpi-row{display:grid;grid-template-columns:repeat(4,1fr);gap:1.25rem;margin-bottom:3rem}
+  .kpi{background:var(--white);border-radius:16px;padding:1.75rem 1.5rem;border-bottom:4px solid var(--gold);box-shadow:0 2px 12px rgba(0,0,0,0.06)}
+  .kpi .num{font-family:'Playfair Display',serif;font-size:2.4rem;font-weight:700;color:var(--dark);line-height:1}
+  .kpi .unit{font-size:1rem;font-weight:400;color:var(--gray)}
+  .kpi .lbl{font-size:12px;font-weight:600;color:var(--gray);margin-top:8px;text-transform:uppercase;letter-spacing:0.06em}
+  .kpi .sub{font-size:11px;color:var(--gold);margin-top:4px;font-weight:500}
+  .summary-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
+  .summary-card{background:var(--white);border-radius:16px;padding:1.75rem;box-shadow:0 2px 12px rgba(0,0,0,0.05)}
+  .summary-card h3{font-size:14px;font-weight:700;color:var(--dark);margin-bottom:1rem;text-transform:uppercase;letter-spacing:0.06em;display:flex;align-items:center;gap:8px}
+  .summary-card h3::before{content:'';display:block;width:4px;height:16px;background:var(--gold);border-radius:2px}
+  .summary-card ul{list-style:none;display:flex;flex-direction:column;gap:8px}
+  .summary-card li{font-size:13.5px;color:var(--text);padding-left:16px;position:relative;line-height:1.5}
+  .summary-card li::before{content:'→';position:absolute;left:0;color:var(--gold);font-weight:700;font-size:12px;top:2px}
+
+  /* ── SLIDE 3: REGION MAP ── */
+  .s3{background:var(--dark2);color:var(--white);padding:5rem 6rem}
+  .s3 .slide-title{color:var(--white)}
+  .s3 .slide-title span{color:var(--gold)}
+  .region-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:1rem;margin-top:2rem}
+  .region-card{border-radius:16px;padding:1.75rem 1.25rem;position:relative;overflow:hidden;transition:transform .2s}
+  .region-card.main{background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);border-top:3px solid var(--gold)}
+  .region-card.sec{background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1)}
+  .region-card .pct{font-family:'Playfair Display',serif;font-size:3rem;font-weight:700;color:var(--gold);line-height:1}
+  .region-card .leads{font-size:1rem;font-weight:600;color:var(--white);margin-top:4px}
+  .region-card .name{font-size:12px;font-weight:600;color:rgba(255,255,255,0.55);margin-top:8px;text-transform:uppercase;letter-spacing:0.07em}
+  .region-card .budget{font-size:11px;color:rgba(255,255,255,0.4);margin-top:10px;padding-top:10px;border-top:1px solid rgba(255,255,255,0.1)}
+  .region-card .budget strong{color:var(--gold-light);font-size:13px}
+  .bar-row{display:flex;align-items:center;gap:12px;margin-top:8px}
+  .bar-track{flex:1;height:5px;background:rgba(255,255,255,0.1);border-radius:3px;overflow:hidden}
+  .bar-fill{height:100%;background:var(--gold);border-radius:3px}
+  .region-bottom{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-top:2rem}
+  .rb-card{background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:12px;padding:1.25rem 1.5rem}
+  .rb-card h4{font-size:12px;font-weight:700;color:var(--gold);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:10px}
+  .rb-card p{font-size:13px;color:rgba(255,255,255,0.65);line-height:1.6}
+
+  /* ── SLIDE 4: CHANNELS ── */
+  .s4{background:var(--offwhite);padding:5rem 6rem}
+  .channel-layout{display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin-top:2.5rem}
+  .platform-block{background:var(--white);border-radius:20px;padding:2rem;box-shadow:0 2px 16px rgba(0,0,0,0.06)}
+  .platform-header{display:flex;align-items:center;gap:12px;margin-bottom:1.5rem;padding-bottom:1rem;border-bottom:2px solid var(--lightgray)}
+  .platform-icon{width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:800}
+  .google-icon{background:#E8F0FE;color:#1A73E8}
+  .meta-icon{background:#EBF5FF;color:#1877F2}
+  .platform-name{font-size:18px;font-weight:700;color:var(--dark)}
+  .platform-budget{font-size:13px;font-weight:600;color:var(--green);margin-top:2px}
+  .format-list{display:flex;flex-direction:column;gap:10px}
+  .format-item{display:flex;align-items:flex-start;gap:12px;padding:10px 0;border-bottom:1px solid var(--lightgray)}
+  .format-item:last-child{border-bottom:none}
+  .format-tag{font-size:10px;font-weight:700;padding:3px 9px;border-radius:10px;text-transform:uppercase;letter-spacing:0.06em;white-space:nowrap;flex-shrink:0;margin-top:2px}
+  .tag-high{background:#FDF6E3;color:#8B0000}
+  .tag-med{background:#FFF3E0;color:#E65100}
+  .tag-vol{background:#E8F0FE;color:#1A73E8}
+  .format-body h4{font-size:13px;font-weight:600;color:var(--dark);margin-bottom:2px}
+  .format-body p{font-size:12px;color:var(--gray);line-height:1.5}
+  .lead-methods{margin-top:2rem;background:var(--dark);border-radius:16px;padding:1.5rem 2rem;display:grid;grid-template-columns:1fr 1fr 1fr;gap:1.5rem}
+  .lead-method{text-align:center}
+  .lead-method .icon{font-size:1.5rem;margin-bottom:6px}
+  .lead-method h4{font-size:13px;font-weight:700;color:var(--gold);margin-bottom:4px}
+  .lead-method p{font-size:11px;color:rgba(255,255,255,0.55);line-height:1.5}
+
+  /* ── SLIDE 5: 8-WEEK PLAN ── */
+  .s5{background:var(--dark);padding:5rem 6rem;color:var(--white)}
+  .s5 .slide-title{color:var(--white)}
+  .s5 .slide-title span{color:var(--gold)}
+  .phase-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.5rem}
+  .phase{border-radius:16px;padding:1.5rem;position:relative;overflow:hidden}
+  .phase.p1{background:rgba(139,0,0,0.2);border:1px solid rgba(139,0,0,0.4)}
+  .phase.p2{background:rgba(201,168,76,0.12);border:1px solid rgba(201,168,76,0.3)}
+  .phase.p3{background:rgba(59,130,246,0.12);border:1px solid rgba(59,130,246,0.3)}
+  .phase.p4{background:rgba(239,68,68,0.1);border:1px solid rgba(239,68,68,0.25)}
+  .phase-num{font-size:11px;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;margin-bottom:4px}
+  .p1 .phase-num{color:#E8B84B}
+  .p2 .phase-num{color:var(--gold)}
+  .p3 .phase-num{color:#60A5FA}
+  .p4 .phase-num{color:#F87171}
+  .phase-weeks{font-size:13px;font-weight:600;color:rgba(255,255,255,0.5);margin-bottom:12px}
+  .phase-title{font-size:15px;font-weight:700;color:var(--white);margin-bottom:12px;line-height:1.3}
+  .phase-items{list-style:none;display:flex;flex-direction:column;gap:6px}
+  .phase-items li{font-size:11.5px;color:rgba(255,255,255,0.65);line-height:1.4;padding-left:12px;position:relative}
+  .phase-items li::before{content:'·';position:absolute;left:2px;color:rgba(255,255,255,0.4);font-size:14px;top:-1px}
+  .ramp-section{margin-top:2.5rem;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:16px;padding:1.5rem 2rem}
+  .ramp-title{font-size:12px;font-weight:700;color:var(--gold);text-transform:uppercase;letter-spacing:0.1em;margin-bottom:1rem}
+  .ramp-bars{display:flex;align-items:flex-end;gap:8px;height:80px}
+  .ramp-bar{flex:1;border-radius:4px 4px 0 0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;position:relative}
+  .ramp-bar .ramp-fill{width:100%;border-radius:4px 4px 0 0;background:linear-gradient(180deg,var(--gold),rgba(201,168,76,0.4))}
+  .ramp-bar .ramp-label{font-size:9px;color:rgba(255,255,255,0.4);margin-top:4px;font-weight:500}
+  .ramp-bar .ramp-val{font-size:9px;color:var(--gold);font-weight:700;position:absolute;top:-16px;white-space:nowrap}
+  .target-line{position:relative;height:2px;background:rgba(239,68,68,0.6);margin-top:-2px;width:100%}
+
+  /* ── SLIDE 6: BUDGET ── */
+  .s6{background:var(--offwhite);padding:5rem 6rem}
+  .budget-layout{display:grid;grid-template-columns:1fr 1.3fr;gap:2rem;margin-top:2.5rem}
+  .budget-left{}
+  .budget-donut{background:var(--white);border-radius:20px;padding:2rem;box-shadow:0 2px 16px rgba(0,0,0,0.06);margin-bottom:1.25rem}
+  .donut-title{font-size:12px;font-weight:700;color:var(--gray);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:1.25rem}
+  .donut-visual{display:flex;align-items:center;gap:1.5rem}
+  .donut-chart{position:relative;width:110px;height:110px;flex-shrink:0}
+  .donut-chart svg{width:110px;height:110px}
+  .donut-center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+  .donut-center .dc-num{font-family:'Playfair Display',serif;font-size:1.4rem;font-weight:700;color:var(--dark);line-height:1}
+  .donut-center .dc-lbl{font-size:9px;color:var(--gray);font-weight:600;text-transform:uppercase;letter-spacing:0.06em}
+  .donut-legend{flex:1}
+  .dl-item{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+  .dl-dot{width:10px;height:10px;border-radius:50%;flex-shrink:0}
+  .dl-name{font-size:12px;color:var(--text);flex:1}
+  .dl-val{font-size:12px;font-weight:600;color:var(--dark)}
+  .budget-summary-card{background:var(--dark);border-radius:16px;padding:1.5rem;color:var(--white)}
+  .bs-row{display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid rgba(255,255,255,0.08);font-size:13px}
+  .bs-row:last-child{border-bottom:none;padding-top:12px;margin-top:4px}
+  .bs-row .bs-label{color:rgba(255,255,255,0.6)}
+  .bs-row .bs-val{font-weight:600;color:var(--white)}
+  .bs-row.total .bs-label{color:var(--gold);font-weight:700;font-size:14px}
+  .bs-row.total .bs-val{color:var(--gold);font-size:16px;font-weight:700}
+  .budget-table-wrap{background:var(--white);border-radius:20px;padding:1.75rem;box-shadow:0 2px 16px rgba(0,0,0,0.06)}
+  .bt-header{display:grid;grid-template-columns:2fr 1fr 1.2fr 1.2fr;gap:0.5rem;padding:0 0 10px;border-bottom:2px solid var(--lightgray);margin-bottom:0.75rem}
+  .bt-header span{font-size:11px;font-weight:700;color:var(--gray);text-transform:uppercase;letter-spacing:0.06em}
+  .bt-row{display:grid;grid-template-columns:2fr 1fr 1.2fr 1.2fr;gap:0.5rem;padding:9px 0;border-bottom:1px solid var(--lightgray);align-items:center}
+  .bt-row:last-child{border-bottom:none}
+  .bt-row.total-row{background:var(--green-light);border-radius:10px;padding:10px 12px;margin-top:8px;border-bottom:none}
+  .bt-row span{font-size:12.5px;color:var(--text)}
+  .bt-row .item-name{font-weight:500}
+  .bt-row.total-row span{font-weight:700;color:var(--green)}
+  .badge-type{font-size:10px;padding:2px 8px;border-radius:8px;font-weight:600}
+  .bt-ad{background:#FEF3C7;color:#92400E}
+  .bt-dev{background:#E0F2FE;color:#075985}
+  .bt-saas{background:#F0FDF4;color:#8B0000}
+  .bt-svc{background:#FAF5FF;color:#7C3AED}
+
+  /* ── SLIDE 7: TEAM ── */
+  .s7{background:var(--dark2);padding:5rem 6rem;color:var(--white)}
+  .s7 .slide-title{color:var(--white)}
+  .s7 .slide-title span{color:var(--gold)}
+  .team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.5rem}
+  .team-card{background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:16px;padding:1.5rem;transition:transform .2s}
+  .team-card:hover{transform:translateY(-3px)}
+  .team-avatar{width:48px;height:48px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.3rem;margin-bottom:1rem}
+  .av1{background:rgba(139,0,0,0.3);border:1px solid rgba(139,0,0,0.5)}
+  .av2{background:rgba(201,168,76,0.2);border:1px solid rgba(201,168,76,0.4)}
+  .av3{background:rgba(59,130,246,0.2);border:1px solid rgba(59,130,246,0.4)}
+  .av4{background:rgba(239,68,68,0.15);border:1px solid rgba(239,68,68,0.35)}
+  .av5{background:rgba(168,85,247,0.2);border:1px solid rgba(168,85,247,0.4)}
+  .team-count{font-family:'Playfair Display',serif;font-size:2rem;font-weight:700;color:var(--gold);line-height:1;margin-bottom:4px}
+  .team-role{font-size:14px;font-weight:700;color:var(--white);margin-bottom:6px}
+  .team-type{font-size:11px;color:rgba(255,255,255,0.45);font-weight:500;margin-bottom:12px}
+  .team-resp{list-style:none;display:flex;flex-direction:column;gap:4px}
+  .team-resp li{font-size:11px;color:rgba(255,255,255,0.6);padding-left:10px;position:relative;line-height:1.4}
+  .team-resp li::before{content:'·';position:absolute;left:1px;color:var(--gold)}
+  .support-section{margin-top:2rem;background:rgba(201,168,76,0.08);border:1px solid rgba(201,168,76,0.25);border-radius:16px;padding:1.5rem 2rem}
+  .support-title{font-size:12px;font-weight:700;color:var(--gold);text-transform:uppercase;letter-spacing:0.1em;margin-bottom:1rem}
+  .support-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+  .support-item{font-size:12px;color:rgba(255,255,255,0.6);line-height:1.5;padding-left:12px;position:relative}
+  .support-item::before{content:'→';position:absolute;left:0;color:var(--gold);font-size:11px;top:1px}
+
+  /* ── SLIDE 8: KEYWORDS & LANDING PAGES ── */
+  .s8{background:var(--offwhite);padding:5rem 6rem}
+  .two-col{display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin-top:2.5rem}
+  .content-card{background:var(--white);border-radius:20px;padding:2rem;box-shadow:0 2px 16px rgba(0,0,0,0.06)}
+  .content-card h3{font-size:15px;font-weight:700;color:var(--dark);margin-bottom:1.25rem;display:flex;align-items:center;gap:8px}
+  .content-card h3 .tag{font-size:10px;font-weight:700;padding:2px 8px;border-radius:8px;background:var(--green-light);color:var(--green)}
+  .kw-group{margin-bottom:1.25rem}
+  .kw-group-title{font-size:11px;font-weight:700;color:var(--gray);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:8px}
+  .kw-chips{display:flex;flex-wrap:wrap;gap:5px}
+  .kw-chip{font-size:11px;background:var(--offwhite);border:1px solid var(--lightgray);border-radius:6px;padding:4px 9px;color:var(--text);font-family:monospace}
+  .kw-chip.high{background:#FDF6E3;border-color:#D4AF37;color:#8B0000}
+  .kw-chip.neg{background:#FFF1F0;border-color:#FECACA;color:#B91C1C}
+  .lp-section{display:flex;flex-direction:column;gap:1rem}
+  .lp-item{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid var(--lightgray)}
+  .lp-item:last-child{border-bottom:none}
+  .lp-num{width:26px;height:26px;border-radius:50%;background:var(--green);color:var(--white);font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px}
+  .lp-body h4{font-size:13px;font-weight:600;color:var(--dark);margin-bottom:2px}
+  .lp-body p{font-size:12px;color:var(--gray);line-height:1.5}
+
+  /* ── SLIDE 9: CREATIVES ── */
+  .s9{background:var(--dark);padding:5rem 6rem;color:var(--white)}
+  .s9 .slide-title{color:var(--white)}
+  .s9 .slide-title span{color:var(--gold)}
+  .creative-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.5rem}
+  .creative-card{border-radius:14px;padding:1.25rem;border:1px solid rgba(255,255,255,0.08)}
+  .cc-static{background:rgba(59,130,246,0.1)}
+  .cc-video{background:rgba(139,0,0,0.15)}
+  .cc-copy{background:rgba(201,168,76,0.1)}
+  .creative-tag{font-size:10px;font-weight:700;padding:3px 9px;border-radius:8px;text-transform:uppercase;letter-spacing:0.07em;margin-bottom:10px;display:inline-block}
+  .ct-static{background:#1E3A5F;color:#93C5FD}
+  .ct-video{background:#1A3D2A;color:#86EFAC}
+  .ct-copy{background:#3D2E0A;color:#FCD34D}
+  .creative-card h4{font-size:13px;font-weight:700;color:var(--white);margin-bottom:8px}
+  .creative-card ul{list-style:none;display:flex;flex-direction:column;gap:5px}
+  .creative-card li{font-size:11.5px;color:rgba(255,255,255,0.6);padding-left:12px;position:relative;line-height:1.4}
+  .creative-card li::before{content:'·';position:absolute;left:2px;color:rgba(255,255,255,0.3);font-size:14px;top:-2px}
+  .direction-bar{margin-top:2rem;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:14px;padding:1.5rem 2rem;display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem}
+  .dir-item h5{font-size:11px;font-weight:700;color:var(--gold);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:5px}
+  .dir-item p{font-size:12px;color:rgba(255,255,255,0.55);line-height:1.5}
+
+  /* ── SLIDE 10: CRM ── */
+  .s10{background:var(--offwhite);padding:5rem 6rem}
+  .crm-layout{display:grid;grid-template-columns:1.2fr 1fr;gap:2rem;margin-top:2.5rem}
+  .flow-steps{display:flex;flex-direction:column;gap:0}
+  .flow-step{display:flex;gap:16px;padding:14px 0}
+  .flow-step:not(:last-child){border-bottom:1px solid var(--lightgray)}
+  .step-num{width:32px;height:32px;border-radius:50%;background:var(--green);color:var(--white);font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+  .step-body h4{font-size:13px;font-weight:600;color:var(--dark);margin-bottom:2px}
+  .step-body p{font-size:12px;color:var(--gray);line-height:1.5}
+  .step-tag{display:inline-block;font-size:10px;font-weight:700;padding:1px 7px;border-radius:6px;margin-left:6px;background:var(--green-light);color:var(--green)}
+  .crm-right{display:flex;flex-direction:column;gap:1.25rem}
+  .sla-card{background:var(--dark);border-radius:16px;padding:1.5rem;color:var(--white)}
+  .sla-card h4{font-size:12px;font-weight:700;color:var(--gold);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:1rem}
+  .sla-row{display:flex;justify-content:space-between;align-items:center;padding:7px 0;border-bottom:1px solid rgba(255,255,255,0.07);font-size:12.5px}
+  .sla-row:last-child{border-bottom:none}
+  .sla-row .sla-metric{color:rgba(255,255,255,0.65)}
+  .sla-row .sla-target{font-weight:700;color:#E8B84B}
+  .sla-row .sla-target.warn{color:#FCD34D}
+  .tech-stack{background:var(--white);border-radius:16px;padding:1.5rem;box-shadow:0 2px 12px rgba(0,0,0,0.06)}
+  .tech-stack h4{font-size:12px;font-weight:700;color:var(--gray);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:0.75rem}
+  .tech-row{display:flex;justify-content:space-between;align-items:center;padding:6px 0;border-bottom:1px solid var(--lightgray);font-size:12.5px}
+  .tech-row:last-child{border-bottom:none}
+  .tech-row .tool-name{font-weight:600;color:var(--dark)}
+  .tech-row .tool-cost{color:var(--green);font-weight:600}
+
+  /* ── SLIDE 11: CLOSING ── */
+  .s11{background:var(--dark);color:var(--white)}
+  .s11-bg{position:absolute;inset:0;background:radial-gradient(ellipse at 30% 60%, rgba(139,0,0,0.22) 0%, transparent 55%), radial-gradient(ellipse at 80% 20%, rgba(200,150,12,0.15) 0%, transparent 50%)}
+  .s11-content{position:relative;z-index:2;padding:5rem 6rem;display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;min-height:100vh}
+  .s11-left h2{font-family:'Playfair Display',serif;font-size:3rem;font-weight:900;line-height:1.15;margin-bottom:1.5rem}
+  .s11-left h2 span{color:var(--gold)}
+  .s11-left p{font-size:1rem;color:rgba(255,255,255,0.6);line-height:1.7;margin-bottom:2rem}
+  .next-steps{display:flex;flex-direction:column;gap:12px}
+  .ns-item{display:flex;align-items:flex-start;gap:12px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:12px;padding:12px 16px}
+  .ns-num{width:26px;height:26px;border-radius:50%;background:var(--gold);color:var(--dark);font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px}
+  .ns-text h5{font-size:13px;font-weight:700;color:var(--white);margin-bottom:2px}
+  .ns-text p{font-size:12px;color:rgba(255,255,255,0.5);line-height:1.4}
+  .s11-right{display:flex;flex-direction:column;gap:1rem}
+  .final-stat{background:rgba(255,255,255,0.05);border:1px solid rgba(201,168,76,0.25);border-radius:16px;padding:1.5rem 2rem;display:flex;align-items:center;gap:1.25rem}
+  .fs-num{font-family:'Playfair Display',serif;font-size:2.5rem;font-weight:700;color:var(--gold);line-height:1;min-width:100px}
+  .fs-body h4{font-size:13px;font-weight:700;color:var(--white);margin-bottom:3px}
+  .fs-body p{font-size:12px;color:rgba(255,255,255,0.5);line-height:1.4}
+  .contact-bar{background:rgba(201,168,76,0.1);border:1px solid rgba(201,168,76,0.3);border-radius:12px;padding:1rem 1.5rem;text-align:center}
+  .contact-bar p{font-size:12px;color:rgba(255,255,255,0.5);margin-bottom:4px}
+  .contact-bar a{font-size:15px;font-weight:700;color:var(--gold);text-decoration:none}
+
+  /* ── PRINT ── */
+  @media print{
+    .nav{display:none}
+    .slide{min-height:0;height:100vh;page-break-after:always;page-break-inside:avoid}
+    body{background:white}
+  }
+
+  /* ── RESPONSIVE ── */
+  @media(max-width:900px){
+    .s1-right,.kpi-row{display:none}
+    .region-grid,.phase-grid,.team-grid,.channel-layout,.two-col,.crm-layout,.s11-content{grid-template-columns:1fr}
+    .s1-content,.s2,.s3,.s4,.s5,.s6,.s7,.s8,.s9,.s10{padding:4rem 2rem}
+    .s11-content{padding:4rem 2rem}
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="nav-brand">
+    <img src="https://whitegold.money/media/whitegold-logo-light.svg?v=20230817" alt="White Gold" style="height:28px;width:auto;display:block">
+  </div>
+  <div class="nav-links">
+    <a href="#s1">Overview</a>
+    <a href="#s3">Regions</a>
+    <a href="#s4">Channels</a>
+    <a href="#s5">Timeline</a>
+    <a href="#s6">Budget</a>
+    <a href="#s7">Team</a>
+    <a href="#s10">CRM</a>
+    <a href="#s11r">Retention</a>
+  </div>
+</nav>
+
+<!-- ════════════════════════════════════════════ -->
+<!-- SLIDE 1: COVER -->
+<!-- ════════════════════════════════════════════ -->
+<section class="slide s1" id="s1">
+  <div class="s1-bg"></div>
+  <div class="s1-grid"></div>
+  <div class="s1-content">
+    <img src="https://whitegold.money/media/whitegold-logo-light.svg?v=20230817" alt="White Gold" style="height:36px;width:auto;margin-bottom:2rem;display:block">
+    <div class="s1-eyebrow">Digital Marketing Plan · 2026</div>
+    <h1 class="s1-headline">2,000 Unique Leads<br><span>Per Week</span></h1>
+    <p class="s1-sub">A full-funnel paid media plan across Google & Meta — built from scratch, achieving target volume within 8 weeks across 5 South Indian states.</p>
+    <div class="s1-pills">
+      <div class="pill">Google Search + PMax</div>
+      <div class="pill">Meta Lead Gen</div>
+      <div class="pill">5 Regions</div>
+      <div class="pill">Inbound Calls + Forms</div>
+      <div class="pill">8-Week Ramp</div>
+    </div>
+  </div>
+  <div class="s1-right">
+    <div class="s1-stat"><div class="num">2K</div><div class="lbl">Leads / Week</div></div>
+    <div class="s1-stat"><div class="num">₹48.1L</div><div class="lbl">Monthly Budget</div></div>
+    <div class="s1-stat"><div class="num">5</div><div class="lbl">Regions</div></div>
+    <div class="s1-stat"><div class="num">8 wks</div><div class="lbl">To Full Scale</div></div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════ -->
+<!-- SLIDE 2: EXECUTIVE SUMMARY -->
+<!-- ════════════════════════════════════════════ -->
+<section class="slide s2" id="s2" style="padding-top:6rem">
+  <div class="slide-header">
+    <div class="slide-number">01 — Executive Summary</div>
+    <h2 class="slide-title">The Plan at a <span>Glance</span></h2>
+  </div>
+  <div class="kpi-row">
+    <div class="kpi">
+      <div class="num">2,000<span class="unit">/wk</span></div>
+      <div class="lbl">Lead Target</div>
+      <div class="sub">Unique, inbound leads</div>
+    </div>
+    <div class="kpi">
+      <div class="num">₹48.1L<span class="unit">/mo</span></div>
+      <div class="lbl">Monthly Budget</div>
+      <div class="sub">60% Google · 40% Meta</div>
+    </div>
+    <div class="kpi">
+      <div class="num">₹500–700</div>
+      <div class="lbl">Blended CPL</div>
+      <div class="sub">Conservative industry benchmark</div>
+    </div>
+    <div class="kpi">
+      <div class="num">~8,667</div>
+      <div class="lbl">Leads / Month</div>
+      <div class="sub">At full scale from Week 8</div>
+    </div>
+  </div>
+  <div class="summary-grid">
+    <div class="summary-card">
+      <h3>What We're Building</h3>
+      <ul>
+        <li>5 regional Google Ads campaigns (Bangalore, Rest-KA, Kerala, AP, Telangana)</li>
+        <li>Meta Lead Gen + Click-to-WhatsApp campaigns per region</li>
+        <li>5 conversion-optimised landing pages with live gold rate widget</li>
+        <li>Inbound call tracking via Exotel with region-to-branch routing</li>
+        <li>Real-time lead sheet + CRM with 5-minute callback SLA</li>
+        <li>15 static ad creatives + 6 video/reel scripts in 4 languages</li>
+      </ul>
+    </div>
+    <div class="summary-card">
+      <h3>Why This Will Work</h3>
+      <ul>
+        <li>Gold category has extremely high-intent search demand — "sell gold near me" converts at 8–15%</li>
+        <li>Meta Instant Forms pre-fill from Facebook profile → highest form completion rates</li>
+        <li>Regional language ads (Kannada, Malayalam, Telugu) deliver 30–40% lower CPL vs English-only</li>
+        <li>Click-to-call ads remove friction for 65+ age group — largest gold seller segment</li>
+        <li>Lookalike audiences from existing customer base accelerate scaling in weeks 3–4</li>
+        <li>Performance Max covers Google Maps leads — critical for branch foot traffic</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════ -->
+<!-- SLIDE 3: REGION TARGETS -->
+<!-- ════════════════════════════════════════════ -->
+<section class="slide s3" id="s3" style="padding-top:6rem">
+  <div class="slide-header">
+    <div class="slide-number" style="color:var(--gold-light)">02 — Regional Breakdown</div>
+    <h2 class="slide-title" style="color:var(--white)">Lead Targets & Budget <span>by Region</span></h2>
+  </div>
+  <div class="region-grid">
+    <div class="region-card main">
+      <div class="pct">50%</div>
+      <div class="leads">1,000 leads/wk</div>
+      <div class="name">Bangalore</div>
+      <div class="bar-row"><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div></div>
+      <div class="budget">Monthly Ad Budget<br><strong>₹26,00,000</strong><br><span style="color:rgba(255,255,255,0.4);font-size:11px">CPL target: ₹500–650</span></div>
+    </div>
+    <div class="region-card sec">
+      <div class="pct">20%</div>
+      <div class="leads">400 leads/wk</div>
+      <div class="name">Rest of Karnataka</div>
+      <div class="bar-row"><div class="bar-track"><div class="bar-fill" style="width:40%"></div></div></div>
+      <div class="budget">Monthly Ad Budget<br><strong>₹8,32,000</strong><br><span style="color:rgba(255,255,255,0.4);font-size:11px">CPL target: ₹500–550</span></div>
+    </div>
+    <div class="region-card sec">
+      <div class="pct">20%</div>
+      <div class="leads">400 leads/wk</div>
+      <div class="name">Kerala</div>
+      <div class="bar-row"><div class="bar-track"><div class="bar-fill" style="width:40%"></div></div></div>
+      <div class="budget">Monthly Ad Budget<br><strong>₹8,32,000</strong><br><span style="color:rgba(255,255,255,0.4);font-size:11px">CPL target: ₹500–550</span></div>
+    </div>
+    <div class="region-card sec">
+      <div class="pct">7%</div>
+      <div class="leads">140 leads/wk</div>
+      <div class="name">Andhra Pradesh</div>
+      <div class="bar-row"><div class="bar-track"><div class="bar-fill" style="width:14%"></div></div></div>
+      <div class="budget">Monthly Ad Budget<br><strong>₹6,24,000</strong><br><span style="color:rgba(255,255,255,0.4);font-size:11px">CPL target: ₹650–700</span></div>
+    </div>
+    <div class="region-card sec">
+      <div class="pct">3%</div>
+      <div class="leads">60 leads/wk</div>
+      <div class="name">Telangana</div>
+      <div class="bar-row"><div class="bar-track"><div class="bar-fill" style="width:6%"></div></div></div>
+      <div class="budget">Monthly Ad Budget<br><strong>₹3,12,000</strong><br><span style="color:rgba(255,255,255,0.4);font-size:11px">CPL target: ₹650–700</span></div>
+    </div>
+  </div>
+  <div class="region-bottom">
+    <div class="rb-card">
+      <h4>Language Strategy by Region</h4>
+      <p>Bangalore & Rest-KA → English + Kannada ads<br>Kerala → Malayalam primary, English secondary<br>AP & Telangana → Telugu primary, English secondary<br><br>Regional language ads consistently deliver 30–40% lower CPL than English-only across this category.</p>
+    </div>
+    <div class="rb-card">
+      <h4>Budget Rationale</h4>
+      <p>Bangalore receives 50% of budget as the most competitive but highest-volume market. Kerala gets proportionally higher budget than AP/Telangana due to gold culture density and existing branch network. AP and Telangana start lean and scale once lead quality is validated.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════ -->
+<!-- SLIDE 4: CHANNELS -->
+<!-- ════════════════════════════════════════════ -->
+<section class="slide s4" id="s4" style="padding-top:6rem">
+  <div class="slide-header">
+    <div class="slide-number">03 — Campaign Channels</div>
+    <h2 class="slide-title">Google & Meta <span>Channel Mix</span></h2>
+  </div>
+  <div class="channel-layout">
+    <div class="platform-block">
+      <div class="platform-header">
+        <div class="platform-icon google-icon">G</div>
+        <div>
+          <div class="platform-name">Google Ads</div>
+          <div class="platform-budget">₹28,80,000 / month · 60% of budget</div>
+        </div>
+      </div>
+      <div class="format-list">
+        <div class="format-item">
+          <span class="format-tag tag-high">Highest CVR</span>
+          <div class="format-body">
+            <h4>Search Campaigns — Call + Form</h4>
+            <p>Keyword-targeted ads for "sell gold near me", "gold loan", "gold buyer [city]". Separate call-only ad group for mobile. 5 campaigns, one per region.</p>
+          </div>
+        </div>
+        <div class="format-item">
+          <span class="format-tag tag-med">Scale</span>
+          <div class="format-body">
+            <h4>Performance Max</h4>
+            <p>AI-driven campaign covering Search, Display, YouTube, Discover & Maps simultaneously. Feed branch location data for Google Maps leads. Launch in Week 5.</p>
+          </div>
+        </div>
+        <div class="format-item">
+          <span class="format-tag tag-vol">Awareness</span>
+          <div class="format-body">
+            <h4>YouTube Pre-Roll + Display Retargeting</h4>
+            <p>15s non-skippable YouTube for Bangalore & Kerala. Display retargeting for website visitors. Keeps White Gold top-of-mind between searches.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="platform-block">
+      <div class="platform-header">
+        <div class="platform-icon meta-icon">f</div>
+        <div>
+          <div class="platform-name">Meta Ads</div>
+          <div class="platform-budget">₹19,20,000 / month · 40% of budget</div>
+        </div>
+      </div>
+      <div class="format-list">
+        <div class="format-item">
+          <span class="format-tag tag-high">Fastest Volume</span>
+          <div class="format-body">
+            <h4>Lead Generation Forms (Instant Forms)</h4>
+            <p>Pre-filled from Facebook profile — name, mobile, city auto-populated. 3-field form. Connect to CRM via webhook. Highest form completion rate of any format.</p>
+          </div>
+        </div>
+        <div class="format-item">
+          <span class="format-tag tag-med">High Engage</span>
+          <div class="format-body">
+            <h4>Click-to-WhatsApp Ads</h4>
+            <p>Ad → opens WhatsApp directly with pre-filled message. Ideal for KA + Kerala (high WhatsApp adoption). Converts older demographics who prefer messaging over forms.</p>
+          </div>
+        </div>
+        <div class="format-item">
+          <span class="format-tag tag-vol">Retargeting</span>
+          <div class="format-body">
+            <h4>Custom Audiences + Lookalike</h4>
+            <p>Retarget website visitors (30 days) + 1% lookalike from existing customer list. Upload 10K+ customers for best LAL quality. Advantage+ for broad scale after Week 6.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="lead-methods">
+    <div class="lead-method">
+      <div class="icon">📞</div>
+      <h4>Inbound Calls</h4>
+      <p>Call-only ads + call extensions. Region-specific tracking numbers. ~50% of expected lead volume.</p>
+    </div>
+    <div class="lead-method">
+      <div class="icon">📋</div>
+      <h4>Web Forms</h4>
+      <p>Meta Instant Forms + landing page forms. 3 fields max. Real-time to Google Sheet / CRM. ~35% of volume.</p>
+    </div>
+    <div class="lead-method">
+      <div class="icon">💬</div>
+      <h4>WhatsApp</h4>
+      <p>Click-to-WhatsApp Meta ads. Pre-filled opening message. Especially effective in Kerala & Karnataka. ~15% of volume.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════ -->
+<!-- SLIDE 5: 8-WEEK TIMELINE -->
+<!-- ════════════════════════════════════════════ -->
+<section class="slide s5" id="s5" style="padding-top:6rem">
+  <div class="slide-header">
+    <div class="slide-number" style="color:rgba(255,255,255,0.5)">04 — Execution Timeline</div>
+    <h2 class="slide-title">0 to 2,000 Leads/Week in <span>8 Weeks</span></h2>
+  </div>
+  <div class="phase-grid">
+    <div class="phase p1">
+      <div class="phase-num">Phase 1</div>
+      <div class="phase-weeks">Weeks 1 – 2</div>
+      <div class="phase-title">Foundation & Infrastructure</div>
+      <ul class="phase-items">
+        <li>Google Ads + Meta Business accounts set up</li>
+        <li>Meta Pixel + Google Tag Manager installed</li>
+        <li>5 regional landing pages built & live</li>
+        <li>Exotel call tracking — region numbers</li>
+        <li>CRM / lead Google Sheet configured</li>
+        <li>Creative brief approved; assets briefed</li>
+        <li>UTM tracking framework set up</li>
+      </ul>
+    </div>
+    <div class="phase p2">
+      <div class="phase-num">Phase 2</div>
+      <div class="phase-weeks">Weeks 3 – 4</div>
+      <div class="phase-title">Launch & Initial Volume</div>
+      <ul class="phase-items">
+        <li>Google Search campaigns live (all 5 regions)</li>
+        <li>Meta Lead Gen Forms live</li>
+        <li>Click-to-WhatsApp ads — KA + Kerala</li>
+        <li>Google Display retargeting activated</li>
+        <li>Meta Lookalike 1% audience live</li>
+        <li>Daily monitoring: CPL, CTR, call answer rate</li>
+        <li>Target: 550–800 leads/week by end of Wk 4</li>
+      </ul>
+    </div>
+    <div class="phase p3">
+      <div class="phase-num">Phase 3</div>
+      <div class="phase-weeks">Weeks 5 – 6</div>
+      <div class="phase-title">Optimise & Scale</div>
+      <ul class="phase-items">
+        <li>Pause underperforming ad sets; scale winners</li>
+        <li>Performance Max launched per region</li>
+        <li>A/B test landing page CTAs and form length</li>
+        <li>YouTube pre-roll — Bangalore + Kerala</li>
+        <li>Retargeting funnel: visited → abandoned form</li>
+        <li>Regional bid adjustments based on CPL data</li>
+        <li>Target: 1,100–1,400 leads/week by Wk 6</li>
+      </ul>
+    </div>
+    <div class="phase p4">
+      <div class="phase-num">Phase 4</div>
+      <div class="phase-weeks">Weeks 7 – 8</div>
+      <div class="phase-title">Full Scale — 2K Target</div>
+      <ul class="phase-items">
+        <li>Target CPA bidding activated (50+ conversions)</li>
+        <li>Scale to ₹4.5L/month total spend</li>
+        <li>Meta Advantage+ for broader reach</li>
+        <li>Automated lead alerts to branches via WhatsApp</li>
+        <li>Weekly lead quality audit with branch teams</li>
+        <li>2,000/week milestone review</li>
+        <li>Month 3 scale-up plan prepared</li>
+      </ul>
+    </div>
+  </div>
+  <div class="ramp-section">
+    <div class="ramp-title">Weekly Lead Volume Ramp-Up Projection</div>
+    <div style="display:flex;align-items:flex-end;gap:10px;height:90px;position:relative">
+      <div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end">
+        <div style="font-size:9px;color:var(--gold);font-weight:700;margin-bottom:4px">150</div>
+        <div style="width:100%;height:10px;background:linear-gradient(180deg,var(--gold),rgba(201,168,76,0.3));border-radius:3px 3px 0 0"></div>
+        <div style="font-size:9px;color:rgba(255,255,255,0.4);margin-top:5px">Wk 1</div>
+      </div>
+      <div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end">
+        <div style="font-size:9px;color:var(--gold);font-weight:700;margin-bottom:4px">350</div>
+        <div style="width:100%;height:20px;background:linear-gradient(180deg,var(--gold),rgba(201,168,76,0.3));border-radius:3px 3px 0 0"></div>
+        <div style="font-size:9px;color:rgba(255,255,255,0.4);margin-top:5px">Wk 2</div>
+      </div>
+      <div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end">
+        <div style="font-size:9px;color:var(--gold);font-weight:700;margin-bottom:4px">550</div>
+        <div style="width:100%;height:32px;background:linear-gradient(180deg,var(--gold),rgba(201,168,76,0.3));border-radius:3px 3px 0 0"></div>
+        <div style="font-size:9px;color:rgba(255,255,255,0.4);margin-top:5px">Wk 3</div>
+      </div>
+      <div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end">
+        <div style="font-size:9px;color:var(--gold);font-weight:700;margin-bottom:4px">800</div>
+        <div style="width:100%;height:46px;background:linear-gradient(180deg,var(--gold),rgba(201,168,76,0.3));border-radius:3px 3px 0 0"></div>
+        <div style="font-size:9px;color:rgba(255,255,255,0.4);margin-top:5px">Wk 4</div>
+      </div>
+      <div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end">
+        <div style="font-size:9px;color:var(--gold);font-weight:700;margin-bottom:4px">1,100</div>
+        <div style="width:100%;height:60px;background:linear-gradient(180deg,var(--gold),rgba(201,168,76,0.3));border-radius:3px 3px 0 0"></div>
+        <div style="font-size:9px;color:rgba(255,255,255,0.4);margin-top:5px">Wk 5</div>
+      </div>
+      <div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end">
+        <div style="font-size:9px;color:var(--gold);font-weight:700;margin-bottom:4px">1,400</div>
+        <div style="width:100%;height:70px;background:linear-gradient(180deg,var(--gold),rgba(201,168,76,0.3));border-radius:3px 3px 0 0"></div>
+        <div style="font-size:9px;color:rgba(255,255,255,0.4);margin-top:5px">Wk 6</div>
+      </div>
+      <div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end">
+        <div style="font-size:9px;color:var(--gold);font-weight:700;margin-bottom:4px">1,700</div>
+        <div style="width:100%;height:78px;background:linear-gradient(180deg,var(--gold),rgba(201,168,76,0.3));border-radius:3px 3px 0 0"></div>
+        <div style="font-size:9px;color:rgba(255,255,255,0.4);margin-top:5px">Wk 7</div>
+      </div>
+      <div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end">
+        <div style="font-size:9px;color:#E8B84B;font-weight:700;margin-bottom:4px">2,000 ✓</div>
+        <div style="width:100%;height:86px;background:linear-gradient(180deg,#E8B84B,rgba(74,222,128,0.3));border-radius:3px 3px 0 0"></div>
+        <div style="font-size:9px;color:rgba(255,255,255,0.4);margin-top:5px">Wk 8</div>
+      </div>
+      <div style="position:absolute;left:0;right:0;bottom:24px;height:1.5px;background:rgba(239,68,68,0.5);pointer-events:none">
+        <span style="position:absolute;right:0;top:-16px;font-size:9px;color:rgba(239,68,68,0.8);font-weight:700">TARGET</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════ -->
+<!-- SLIDE 6: BUDGET -->
+<!-- ════════════════════════════════════════════ -->
+<section class="slide s6" id="s6" style="padding-top:6rem">
+  <div class="slide-header">
+    <div class="slide-number">05 — Investment</div>
+    <h2 class="slide-title">Budget & Cost <span>Breakdown</span></h2>
+  </div>
+  <div class="budget-layout">
+    <div class="budget-left">
+      <div class="budget-donut">
+        <div class="donut-title">Monthly Ad Spend Allocation</div>
+        <div class="donut-visual">
+          <div class="donut-chart">
+            <svg viewBox="0 0 110 110" xmlns="http://www.w3.org/2000/svg">
+              <!-- Google 60% -->
+              <circle cx="55" cy="55" r="40" fill="none" stroke="#E8F0FE" stroke-width="18"/>
+              <circle cx="55" cy="55" r="40" fill="none" stroke="#1A73E8" stroke-width="18"
+                stroke-dasharray="150.8 100.5" stroke-dashoffset="0" transform="rotate(-90 55 55)"/>
+              <!-- Meta 40% -->
+              <circle cx="55" cy="55" r="40" fill="none" stroke="#1877F2" stroke-width="18" stroke-opacity="0.7"
+                stroke-dasharray="100.5 150.8" stroke-dashoffset="-150.8" transform="rotate(-90 55 55)"/>
+            </svg>
+            <div class="donut-center">
+              <div class="dc-num">₹48L</div>
+              <div class="dc-lbl">/ Month</div>
+            </div>
+          </div>
+          <div class="donut-legend">
+            <div class="dl-item"><div class="dl-dot" style="background:#1A73E8"></div><span class="dl-name">Google Ads — 60%</span><span class="dl-val">₹28,80,000</span></div>
+            <div class="dl-item"><div class="dl-dot" style="background:#1877F2;opacity:.7"></div><span class="dl-name">Meta Ads — 40%</span><span class="dl-val">₹19,20,000</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="budget-summary-card">
+        <div class="bs-row"><span class="bs-label">Monthly Google Ads spend (60%)</span><span class="bs-val">₹28,80,000</span></div>
+        <div class="bs-row"><span class="bs-label">Monthly Meta Ads spend (40%)</span><span class="bs-val">₹19,20,000</span></div>
+        <div class="bs-row"><span class="bs-label">Monthly operations & tools</span><span class="bs-val">₹11,000</span></div>
+        <div class="bs-row total"><span class="bs-label">Total monthly recurring</span><span class="bs-val">₹48,11,000/mo</span></div>
+        <div class="bs-row"><span class="bs-label">Blended CPL</span><span class="bs-val" style="color:#E8B84B">₹500–700</span></div>
+      </div>
+    </div>
+    <div>
+      <div class="budget-table-wrap">
+        <div class="bt-header" style="grid-template-columns:2.5fr 1fr 1.5fr">
+          <span>Line Item</span><span>Type</span><span>Monthly Cost</span>
+        </div>
+        <div class="bt-row" style="grid-template-columns:2.5fr 1fr 1.5fr"><span class="item-name">Google Ads spend (60%)</span><span><em class="badge-type bt-ad">Ad</em></span><span style="color:var(--green);font-weight:600">₹28,80,000</span></div>
+        <div class="bt-row" style="grid-template-columns:2.5fr 1fr 1.5fr"><span class="item-name">Meta Ads spend (40%)</span><span><em class="badge-type bt-ad">Ad</em></span><span style="color:var(--green);font-weight:600">₹19,20,000</span></div>
+        <div class="bt-row" style="grid-template-columns:2.5fr 1fr 1.5fr"><span class="item-name">Call tracking — Exotel</span><span><em class="badge-type bt-saas">SaaS</em></span><span>₹8,000</span></div>
+        <div class="bt-row" style="grid-template-columns:2.5fr 1fr 1.5fr"><span class="item-name">CRM + Zapier automation</span><span><em class="badge-type bt-saas">SaaS</em></span><span>₹3,000</span></div>
+        <div class="bt-row total-row" style="grid-template-columns:2.5fr 1fr 1.5fr"><span class="item-name">TOTAL MONTHLY</span><span></span><span>₹48,11,000</span></div>
+      </div>
+      <div style="margin-top:1rem;background:var(--dark);border-radius:14px;padding:1.25rem 1.5rem">
+        <p style="font-size:12px;font-weight:700;color:var(--gold);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:10px">What We Need to Get Started</p>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+          <div style="font-size:12px;color:rgba(255,255,255,0.65);padding-left:12px;position:relative;line-height:1.5"><span style="position:absolute;left:0;color:var(--gold)">→</span>Google Ads account access or new account creation</div>
+          <div style="font-size:12px;color:rgba(255,255,255,0.65);padding-left:12px;position:relative;line-height:1.5"><span style="position:absolute;left:0;color:var(--gold)">→</span>Meta Business Manager access</div>
+          <div style="font-size:12px;color:rgba(255,255,255,0.65);padding-left:12px;position:relative;line-height:1.5"><span style="position:absolute;left:0;color:var(--gold)">→</span>Website CMS access — Pixel + GTM install</div>
+          <div style="font-size:12px;color:rgba(255,255,255,0.65);padding-left:12px;position:relative;line-height:1.5"><span style="position:absolute;left:0;color:var(--gold)">→</span>Existing customer data (10K+ for lookalike)</div>
+          <div style="font-size:12px;color:rgba(255,255,255,0.65);padding-left:12px;position:relative;line-height:1.5"><span style="position:absolute;left:0;color:var(--gold)">→</span>Branch phone numbers per region</div>
+          <div style="font-size:12px;color:rgba(255,255,255,0.65);padding-left:12px;position:relative;line-height:1.5"><span style="position:absolute;left:0;color:var(--gold)">→</span>Brand kit — logo, branch photos, colours</div>
+          <div style="font-size:12px;color:rgba(255,255,255,0.65);padding-left:12px;position:relative;line-height:1.5"><span style="position:absolute;left:0;color:var(--gold)">→</span>Creative + landing page copy sign-off (3 days)</div>
+          <div style="font-size:12px;color:rgba(255,255,255,0.65);padding-left:12px;position:relative;line-height:1.5"><span style="position:absolute;left:0;color:var(--gold)">→</span>Dedicated POC for lead handoff to branches</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════ -->
+<!-- SLIDE 7: TEAM -->
+<!-- ════════════════════════════════════════════ -->
+<section class="slide s7" id="s7" style="padding-top:6rem">
+  <div class="slide-header">
+    <div class="slide-number" style="color:rgba(255,255,255,0.5)">06 — Team & Resources</div>
+    <h2 class="slide-title">Team Required to <span>Execute</span></h2>
+  </div>
+  <div class="team-grid" style="grid-template-columns:repeat(4,1fr)">
+    <div class="team-card">
+      <div class="team-avatar av1">📊</div>
+      <div class="team-count">1</div>
+      <div class="team-role">Performance Marketer</div>
+      <div class="team-type">In-house</div>
+      <ul class="team-resp">
+        <li>Google Ads + Meta campaign management</li>
+        <li>Daily bid optimisation & scaling</li>
+        <li>Keyword research & negative management</li>
+        <li>Weekly performance reporting</li>
+        <li>A/B testing & CPL optimisation</li>
+      </ul>
+    </div>
+    <div class="team-card">
+      <div class="team-avatar av2">🎨</div>
+      <div class="team-count">1</div>
+      <div class="team-role">Creative Designer</div>
+      <div class="team-type">Part-time / Freelance</div>
+      <ul class="team-resp">
+        <li>15 static ad creatives (4 languages)</li>
+        <li>6 video/reel concepts & storyboards</li>
+        <li>Monthly creative refresh</li>
+        <li>Landing page visual design</li>
+        <li>WhatsApp ad templates</li>
+      </ul>
+    </div>
+    <div class="team-card">
+      <div class="team-avatar av3">💻</div>
+      <div class="team-count">1</div>
+      <div class="team-role">Web Developer</div>
+      <div class="team-type">Freelance (one-time)</div>
+      <ul class="team-resp">
+        <li>5 regional landing pages</li>
+        <li>Google Tag Manager setup</li>
+        <li>Meta Pixel + Conversions API</li>
+        <li>Call tracking integration</li>
+        <li>Lead form → CRM webhook</li>
+      </ul>
+    </div>
+    <div class="team-card">
+      <div class="team-avatar av4">📞</div>
+      <div class="team-count">3–5</div>
+      <div class="team-role">Lead Response Team</div>
+      <div class="team-type">Internal — Critical Hire</div>
+      <ul class="team-resp">
+        <li>Call back all leads within 5 minutes</li>
+        <li>WhatsApp message response</li>
+        <li>Appointment booking + confirmation</li>
+        <li>Lead status updates in CRM</li>
+        <li>Route to nearest branch</li>
+      </ul>
+    </div>
+  </div>
+  <div class="support-section">
+    <div class="support-title">What We Need from White Gold</div>
+    <div class="support-grid">
+      <div class="support-item">Google Ads + Meta Business account access (or create new)</div>
+      <div class="support-item">Website CMS access for landing page hosting + Pixel install</div>
+      <div class="support-item">Existing customer data (10K+ records) for Meta lookalike audience</div>
+      <div class="support-item">Branch phone numbers per region for call routing setup</div>
+      <div class="support-item">Brand asset kit — logo, photos, approved messaging</div>
+      <div class="support-item">Creative + landing page copy approval within 3 days of submission</div>
+      <div class="support-item">Dedicated internal POC for lead handoff coordination</div>
+      <div class="support-item">Weekly 30-min review sync with marketing team</div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════ -->
+<!-- SLIDE 8: KEYWORDS & LANDING PAGES -->
+<!-- ════════════════════════════════════════════ -->
+<section class="slide s8" id="s8" style="padding-top:6rem">
+  <div class="slide-header">
+    <div class="slide-number">07 — Keywords & Landing Pages</div>
+    <h2 class="slide-title">Search Strategy & <span>Conversion Assets</span></h2>
+  </div>
+  <div class="two-col">
+    <div class="content-card">
+      <h3>Google Keyword Groups <span class="tag">5 Ad Groups / Region</span></h3>
+      <div class="kw-group">
+        <div class="kw-group-title">Sell Gold — Highest Intent (₹35–60/click)</div>
+        <div class="kw-chips">
+          <span class="kw-chip high">sell gold near me</span>
+          <span class="kw-chip high">sell gold for cash</span>
+          <span class="kw-chip high">gold buyer near me</span>
+          <span class="kw-chip high">instant cash for gold</span>
+          <span class="kw-chip high">sell old gold jewellery</span>
+        </div>
+      </div>
+      <div class="kw-group">
+        <div class="kw-group-title">Gold Loan — High Intent (₹40–70/click)</div>
+        <div class="kw-chips">
+          <span class="kw-chip high">gold loan near me</span>
+          <span class="kw-chip high">loan against gold</span>
+          <span class="kw-chip high">instant gold loan</span>
+          <span class="kw-chip high">emergency gold loan</span>
+        </div>
+      </div>
+      <div class="kw-group">
+        <div class="kw-group-title">Hyper-local Modifiers (₹15–35/click)</div>
+        <div class="kw-chips">
+          <span class="kw-chip">sell gold koramangala</span>
+          <span class="kw-chip">gold buyer jayanagar</span>
+          <span class="kw-chip">gold loan kochi</span>
+          <span class="kw-chip">sell gold calicut</span>
+          <span class="kw-chip">gold buyers hyderabad</span>
+        </div>
+      </div>
+      <div class="kw-group">
+        <div class="kw-group-title">Negative Keywords — Block on Day 1</div>
+        <div class="kw-chips">
+          <span class="kw-chip neg">gold jewellery buy</span>
+          <span class="kw-chip neg">digital gold</span>
+          <span class="kw-chip neg">gold ETF</span>
+          <span class="kw-chip neg">sovereign gold bond</span>
+          <span class="kw-chip neg">gold necklace design</span>
+        </div>
+      </div>
+    </div>
+    <div class="content-card">
+      <h3>Landing Page Blueprint <span class="tag">5 Regional Variants</span></h3>
+      <div class="lp-section">
+        <div class="lp-item">
+          <div class="lp-num">1</div>
+          <div class="lp-body">
+            <h4>Hero — Above Fold</h4>
+            <p>Regional headline + click-to-call CTA + 2-field callback form. Trust badges: "1L+ customers | 5-min valuation | Best rate guarantee". No navigation menu.</p>
+          </div>
+        </div>
+        <div class="lp-item">
+          <div class="lp-num">2</div>
+          <div class="lp-body">
+            <h4>Live Gold Rate Widget</h4>
+            <p>Auto-updating 22K/18K rate, refreshes every 15 min. Creates urgency and trust — the #1 reason people visit whitegold.money.</p>
+          </div>
+        </div>
+        <div class="lp-item">
+          <div class="lp-num">3</div>
+          <div class="lp-body">
+            <h4>How It Works (3 Steps)</h4>
+            <p>Walk in → Free valuation (5 mins) → Cash in hand. Simple icons. Removes anxiety about the process.</p>
+          </div>
+        </div>
+        <div class="lp-item">
+          <div class="lp-num">4</div>
+          <div class="lp-body">
+            <h4>Branch Locator + Social Proof</h4>
+            <p>Region-specific branch list with click-to-call. Google Reviews widget. "4.7★ | 1,200+ reviews" above the fold.</p>
+          </div>
+        </div>
+        <div class="lp-item">
+          <div class="lp-num">5</div>
+          <div class="lp-body">
+            <h4>Sticky Footer CTA (Mobile)</h4>
+            <p>[Call Now] | [WhatsApp] | [Get Callback] — always visible while scrolling. Floating WhatsApp button throughout.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════ -->
+<!-- SLIDE 9: CREATIVES -->
+<!-- ════════════════════════════════════════════ -->
+<section class="slide s9" id="s9" style="padding-top:6rem">
+  <div class="slide-header">
+    <div class="slide-number" style="color:rgba(255,255,255,0.5)">08 — Creative Strategy</div>
+    <h2 class="slide-title">Ad Creatives & <span>Messaging</span></h2>
+  </div>
+  <div class="creative-grid">
+    <div class="creative-card cc-static">
+      <div class="creative-tag ct-static">Static Ads — 15 Required</div>
+      <h4>Key Concepts</h4>
+      <ul>
+        <li><strong>Outcome-first:</strong> "Get ₹50,000 for your old gold — today"</li>
+        <li><strong>Urgency:</strong> "Gold rates are high. Today is the right day."</li>
+        <li><strong>Trust:</strong> Real branch photos, not stock gold bars</li>
+        <li><strong>Regional:</strong> Kannada / Malayalam / Telugu overlays</li>
+        <li><strong>Comparison:</strong> "Bank takes 3 days | White Gold: 5 mins"</li>
+        <li>Formats: 1080×1080 feed + 1080×1920 story + 1200×628 display</li>
+      </ul>
+    </div>
+    <div class="creative-card cc-video">
+      <div class="creative-tag ct-video">Video / Reels — 6 Scripts</div>
+      <h4>Video Formats</h4>
+      <ul>
+        <li><strong>30s brand:</strong> Gold sitting unused → White Gold branch → cash in hand</li>
+        <li><strong>15s rate:</strong> Gold rate ticker → 3 benefits → CTA (YouTube non-skippable)</li>
+        <li><strong>Testimonial ×2:</strong> Real customer, natural setting, Kannada + Malayalam</li>
+        <li><strong>15s story:</strong> Fast-cut branch visit → cash. Telugu subtitles.</li>
+        <li><strong>Explainer:</strong> 3-step animated process, English + Kannada voiceover</li>
+      </ul>
+    </div>
+    <div class="creative-card cc-copy">
+      <div class="creative-tag ct-copy">Google RSA Copy</div>
+      <h4>Top Headlines</h4>
+      <ul>
+        <li>"Sell Gold for Cash Today"</li>
+        <li>"Best Gold Rate in Bangalore"</li>
+        <li>"5-Minute Gold Valuation — Free"</li>
+        <li>"100,000+ Happy Customers"</li>
+        <li>"Same Day Cash Guaranteed"</li>
+        <li>"Higher Price Than Banks"</li>
+        <li>15 headlines + 4 descriptions per campaign</li>
+      </ul>
+    </div>
+  </div>
+  <div class="direction-bar">
+    <div class="dir-item">
+      <h5>Tone</h5>
+      <p>Trustworthy + urgent. NOT luxury. Meet customers where they are — need or opportunity.</p>
+    </div>
+    <div class="dir-item">
+      <h5>Visuals</h5>
+      <p>Real people, real branches. Person handing over jewellery, counting cash. No stock photos.</p>
+    </div>
+    <div class="dir-item">
+      <h5>Numbers</h5>
+      <p>Specific amounts outperform vague claims. "Get ₹50,000" beats "Get best price".</p>
+    </div>
+    <div class="dir-item">
+      <h5>Language</h5>
+      <p>English headlines, regional language body copy. Familiar words build trust in tier-2 cities.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════ -->
+<!-- SLIDE 10: CRM & LEAD ROUTING -->
+<!-- ════════════════════════════════════════════ -->
+<section class="slide s10" id="s10" style="padding-top:6rem">
+  <div class="slide-header">
+    <div class="slide-number">09 — CRM & Lead Routing</div>
+    <h2 class="slide-title">From Lead Capture to <span>Branch Visit</span></h2>
+  </div>
+  <div class="crm-layout">
+    <div class="content-card">
+      <h3>Lead Flow — 8 Steps</h3>
+      <div class="flow-steps">
+        <div class="flow-step">
+          <div class="step-num">1</div>
+          <div class="step-body"><h4>Lead Captured <span class="step-tag">Auto</span></h4><p>Form fill, call, or WhatsApp. System logs: Name, Mobile, Area, Source, Timestamp, UTM data.</p></div>
+        </div>
+        <div class="flow-step">
+          <div class="step-num">2</div>
+          <div class="step-body"><h4>Region Identified <span class="step-tag">Auto</span></h4><p>Auto-routed by pincode or stated city. Bangalore / Kerala / Rest-KA / AP / Telangana.</p></div>
+        </div>
+        <div class="flow-step">
+          <div class="step-num">3</div>
+          <div class="step-body"><h4>Branch Assigned <span class="step-tag">Auto</span></h4><p>Nearest branch identified using area-to-branch lookup table. Branch manager name attached.</p></div>
+        </div>
+        <div class="flow-step">
+          <div class="step-num">4</div>
+          <div class="step-body"><h4>Alert Sent <span class="step-tag">&lt;60 sec</span></h4><p>Branch team gets WhatsApp + SMS: "New lead: [Name] | [Mobile] | [Area] | Source: Google"</p></div>
+        </div>
+        <div class="flow-step">
+          <div class="step-num">5</div>
+          <div class="step-body"><h4>Callback Within 5 Minutes <span class="step-tag">Critical</span></h4><p>Call handler dials lead. After 30 minutes, conversion rate drops by ~80%. This is the most important SLA.</p></div>
+        </div>
+        <div class="flow-step">
+          <div class="step-num">6</div>
+          <div class="step-body"><h4>Status Updated + Appointment Set</h4><p>Mark: Contacted / Not reachable / Appointment booked. SMS confirmation sent to customer.</p></div>
+        </div>
+        <div class="flow-step">
+          <div class="step-num">7</div>
+          <div class="step-body"><h4>Retry for Non-Reachable</h4><p>3 auto-retry attempts: +30 min, +3 hours, +24 hours. Mark lost after 3rd failed attempt.</p></div>
+        </div>
+        <div class="flow-step">
+          <div class="step-num">8</div>
+          <div class="step-body"><h4>Weekly Reporting</h4><p>Every Monday: leads received vs called vs converted by region and source. Feeds back to ad optimisation.</p></div>
+        </div>
+      </div>
+    </div>
+    <div class="crm-right">
+      <div class="sla-card">
+        <h4>Response SLA Targets</h4>
+        <div class="sla-row"><span class="sla-metric">First call attempt</span><span class="sla-target">Within 5 minutes</span></div>
+        <div class="sla-row"><span class="sla-metric">WhatsApp response</span><span class="sla-target">Within 5 minutes</span></div>
+        <div class="sla-row"><span class="sla-metric">Call answer rate</span><span class="sla-target">85%+</span></div>
+        <div class="sla-row"><span class="sla-metric">Retry attempts</span><span class="sla-target warn">3× over 24 hrs</span></div>
+        <div class="sla-row"><span class="sla-metric">Lead → visit rate</span><span class="sla-target warn">25–35% target</span></div>
+        <div class="sla-row"><span class="sla-metric">Visit → conversion</span><span class="sla-target">70%+ target</span></div>
+      </div>
+      <div class="tech-stack">
+        <h4>Tech Stack</h4>
+        <div class="tech-row"><span class="tool-name">Exotel / MyOperator</span><span class="tool-cost">₹8,000/mo</span></div>
+        <div class="tech-row"><span class="tool-name">Zapier (Meta → Sheet)</span><span class="tool-cost">₹1,500/mo</span></div>
+        <div class="tech-row"><span class="tool-name">Google Sheets (CRM)</span><span class="tool-cost">Free</span></div>
+        <div class="tech-row"><span class="tool-name">Google Tag Manager</span><span class="tool-cost">Free</span></div>
+        <div class="tech-row"><span class="tool-name">WhatsApp Business API</span><span class="tool-cost">₹3,000/mo</span></div>
+        <div class="tech-row"><span class="tool-name">Looker Studio (reports)</span><span class="tool-cost">Free</span></div>
+      </div>
+      <div style="background:var(--green-light);border-radius:12px;padding:1rem 1.25rem;border-left:4px solid var(--green)">
+        <p style="font-size:12px;font-weight:700;color:var(--green);margin-bottom:4px">⚠ Critical Operational Risk</p>
+        <p style="font-size:12px;color:var(--text);line-height:1.5">The 5-minute callback SLA is the single biggest variable in conversion success. Ads and keywords can drive 2,000 leads/week — but if branch teams miss the callback window, conversion drops 80%. The 3–5 person response team is as important as any ad campaign.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════ -->
+<!-- SLIDE 11: RETENTION MARKETING -->
+<!-- ════════════════════════════════════════════ -->
+<section class="slide s10" id="s11r" style="padding-top:6rem">
+  <div class="slide-header">
+    <div class="slide-number">10 — Retention Marketing</div>
+    <h2 class="slide-title">Lead Signup to <span>Conversion Flow</span></h2>
+    <p style="font-size:13px;color:var(--gray);margin-top:6px">Automated multi-channel follow-up sequence triggered the moment a lead signs up</p>
+  </div>
+
+  <div style="display:grid;grid-template-columns:1.6fr 1fr;gap:2rem;margin-top:2rem">
+
+    <!-- FLOW -->
+    <div style="background:var(--white);border-radius:20px;padding:2rem;box-shadow:0 2px 16px rgba(0,0,0,0.06)">
+      <div style="font-size:11px;font-weight:700;color:var(--gray);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:1.5rem">Automated Sequence — Triggered on Lead Signup</div>
+
+      <!-- Step 0: Signup -->
+      <div style="display:flex;gap:14px;align-items:flex-start;margin-bottom:0">
+        <div style="display:flex;flex-direction:column;align-items:center">
+          <div style="width:36px;height:36px;border-radius:50%;background:var(--dark);color:var(--gold);font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0">✦</div>
+          <div style="width:2px;flex:1;background:var(--lightgray);min-height:28px;margin:4px 0"></div>
+        </div>
+        <div style="padding-bottom:1.25rem">
+          <div style="display:flex;align-items:center;gap:8px;margin-bottom:3px">
+            <span style="font-size:13px;font-weight:700;color:var(--dark)">Lead Signup</span>
+            <span style="font-size:10px;background:var(--dark);color:var(--gold);padding:2px 8px;border-radius:8px;font-weight:700">T = 0</span>
+          </div>
+          <p style="font-size:12px;color:var(--gray);line-height:1.5">Form fill / inbound call / WhatsApp — lead captured in CRM. Sequence auto-triggers immediately.</p>
+        </div>
+      </div>
+
+      <!-- Step 1: WhatsApp -->
+      <div style="display:flex;gap:14px;align-items:flex-start">
+        <div style="display:flex;flex-direction:column;align-items:center">
+          <div style="width:36px;height:36px;border-radius:50%;background:#FDF6E3;border:2px solid #8B0000;color:#8B0000;font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0">1</div>
+          <div style="width:2px;flex:1;background:var(--lightgray);min-height:28px;margin:4px 0"></div>
+        </div>
+        <div style="padding-bottom:1.25rem;flex:1">
+          <div style="display:flex;align-items:center;gap:8px;margin-bottom:3px">
+            <span style="font-size:13px;font-weight:700;color:var(--dark)">💬 WhatsApp Message</span>
+            <span style="font-size:10px;background:#FDF6E3;color:#8B0000;padding:2px 8px;border-radius:8px;font-weight:700">Instant — next second</span>
+          </div>
+          <p style="font-size:12px;color:var(--gray);line-height:1.5">Auto-send via WhatsApp Business API. Template: <em>"Hi [Name], thanks for reaching out to White Gold! Get the best rate for your gold today. Our team will call you within 5 minutes. 📍 Nearest branch: [Branch Name]"</em></p>
+          <div style="margin-top:6px;display:flex;gap:6px">
+            <span style="font-size:10px;background:#F0FDF4;color:#8B0000;padding:2px 8px;border-radius:6px;font-weight:600">Highest open rate</span>
+            <span style="font-size:10px;background:#F0FDF4;color:#8B0000;padding:2px 8px;border-radius:6px;font-weight:600">Instant delivery</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Step 2: If no response after 1 day -->
+      <div style="display:flex;gap:14px;align-items:flex-start">
+        <div style="display:flex;flex-direction:column;align-items:center">
+          <div style="width:36px;height:36px;border-radius:50%;background:#FEF3C7;border:2px solid #D97706;color:#D97706;font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0">2</div>
+          <div style="width:2px;flex:1;background:var(--lightgray);min-height:28px;margin:4px 0"></div>
+        </div>
+        <div style="padding-bottom:1.25rem;flex:1">
+          <div style="display:flex;align-items:center;gap:8px;margin-bottom:3px">
+            <span style="font-size:13px;font-weight:700;color:var(--dark)">📱 SMS</span>
+            <span style="font-size:10px;background:#FEF3C7;color:#D97706;padding:2px 8px;border-radius:8px;font-weight:700">+24 hrs — if WA not delivered</span>
+          </div>
+          <p style="font-size:12px;color:var(--gray);line-height:1.5">Triggered if WhatsApp shows undelivered or no read after 24 hours. SMS via Exotel/Msg91: <em>"White Gold: Hi [Name], get instant cash for your gold today. Best rates guaranteed. Call 9590704444 or visit your nearest branch."</em></p>
+          <div style="margin-top:6px;display:flex;gap:6px">
+            <span style="font-size:10px;background:#FFFBEB;color:#B45309;padding:2px 8px;border-radius:6px;font-weight:600">Works on all phones</span>
+            <span style="font-size:10px;background:#FFFBEB;color:#B45309;padding:2px 8px;border-radius:6px;font-weight:600">No internet needed</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Step 3: RCS -->
+      <div style="display:flex;gap:14px;align-items:flex-start">
+        <div style="display:flex;flex-direction:column;align-items:center">
+          <div style="width:36px;height:36px;border-radius:50%;background:#EDE9FE;border:2px solid #7C3AED;color:#7C3AED;font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0">3</div>
+          <div style="width:2px;flex:1;background:var(--lightgray);min-height:28px;margin:4px 0"></div>
+        </div>
+        <div style="padding-bottom:1.25rem;flex:1">
+          <div style="display:flex;align-items:center;gap:8px;margin-bottom:3px">
+            <span style="font-size:13px;font-weight:700;color:var(--dark)">✨ RCS Message</span>
+            <span style="font-size:10px;background:#EDE9FE;color:#7C3AED;padding:2px 8px;border-radius:8px;font-weight:700">+24 hrs — if SMS not delivered</span>
+          </div>
+          <p style="font-size:12px;color:var(--gray);line-height:1.5">Rich Communication Services — like SMS but with images, buttons, and branding. Send White Gold logo + gold rate + CTA button: <em>[Get My Gold Rate] [Find Branch]</em>. Supported on Android via Google Messages. Via Msg91 / Kaleyra RCS.</p>
+          <div style="margin-top:6px;display:flex;gap:6px">
+            <span style="font-size:10px;background:#F5F3FF;color:#6D28D9;padding:2px 8px;border-radius:6px;font-weight:600">Rich media + buttons</span>
+            <span style="font-size:10px;background:#F5F3FF;color:#6D28D9;padding:2px 8px;border-radius:6px;font-weight:600">Higher CTR than SMS</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Step 4: Email -->
+      <div style="display:flex;gap:14px;align-items:flex-start">
+        <div style="display:flex;flex-direction:column;align-items:center">
+          <div style="width:36px;height:36px;border-radius:50%;background:#FEE2E2;border:2px solid #DC2626;color:#DC2626;font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0">4</div>
+        </div>
+        <div style="flex:1">
+          <div style="display:flex;align-items:center;gap:8px;margin-bottom:3px">
+            <span style="font-size:13px;font-weight:700;color:var(--dark)">📧 Email</span>
+            <span style="font-size:10px;background:#FEE2E2;color:#DC2626;padding:2px 8px;border-radius:8px;font-weight:700">Last resort — if RCS not delivered</span>
+          </div>
+          <p style="font-size:12px;color:var(--gray);line-height:1.5">Final fallback via Mailchimp / SendGrid. Subject: <em>"[Name], your gold valuation is waiting"</em>. Body: live gold rate, branch locator map, CTA button. Collected at form fill — make email field mandatory on landing pages.</p>
+          <div style="margin-top:6px;display:flex;gap:6px">
+            <span style="font-size:10px;background:#FEF2F2;color:#B91C1C;padding:2px 8px;border-radius:6px;font-weight:600">Lowest cost</span>
+            <span style="font-size:10px;background:#FEF2F2;color:#B91C1C;padding:2px 8px;border-radius:6px;font-weight:600">Rich content</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT PANEL -->
+    <div style="display:flex;flex-direction:column;gap:1.25rem">
+
+      <!-- Timeline summary -->
+      <div style="background:var(--dark);border-radius:16px;padding:1.5rem;color:var(--white)">
+        <div style="font-size:11px;font-weight:700;color:var(--gold);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:1rem">Sequence Timeline</div>
+        <div style="display:flex;flex-direction:column;gap:8px">
+          <div style="display:flex;justify-content:space-between;align-items:center;font-size:12.5px;padding:7px 0;border-bottom:1px solid rgba(255,255,255,0.07)">
+            <span style="color:rgba(255,255,255,0.65)">💬 WhatsApp</span>
+            <span style="color:#E8B84B;font-weight:700">T + 0 sec</span>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;font-size:12.5px;padding:7px 0;border-bottom:1px solid rgba(255,255,255,0.07)">
+            <span style="color:rgba(255,255,255,0.65)">📱 SMS fallback</span>
+            <span style="color:#FCD34D;font-weight:700">T + 24 hrs</span>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;font-size:12.5px;padding:7px 0;border-bottom:1px solid rgba(255,255,255,0.07)">
+            <span style="color:rgba(255,255,255,0.65)">✨ RCS fallback</span>
+            <span style="color:#C084FC;font-weight:700">T + 48 hrs</span>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;font-size:12.5px;padding:7px 0">
+            <span style="color:rgba(255,255,255,0.65)">📧 Email fallback</span>
+            <span style="color:#F87171;font-weight:700">T + 72 hrs</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Trigger logic -->
+      <div style="background:var(--white);border-radius:16px;padding:1.5rem;box-shadow:0 2px 12px rgba(0,0,0,0.06)">
+        <div style="font-size:11px;font-weight:700;color:var(--gray);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:0.75rem">Trigger Logic</div>
+        <div style="display:flex;flex-direction:column;gap:8px;font-size:12px;color:var(--text);line-height:1.5">
+          <div style="padding:8px 10px;background:var(--offwhite);border-radius:8px">If WA <strong>delivered + read</strong> → no SMS needed. Stop sequence.</div>
+          <div style="padding:8px 10px;background:var(--offwhite);border-radius:8px">If WA <strong>not delivered in 24h</strong> → trigger SMS.</div>
+          <div style="padding:8px 10px;background:var(--offwhite);border-radius:8px">If SMS <strong>not delivered</strong> → trigger RCS.</div>
+          <div style="padding:8px 10px;background:var(--offwhite);border-radius:8px">If RCS <strong>not delivered</strong> → trigger Email.</div>
+          <div style="padding:8px 10px;background:#FDF6E3;border-radius:8px;color:#8B0000;font-weight:600">Lead responds at any stage → stop sequence, mark active.</div>
+        </div>
+      </div>
+
+      <!-- Tools -->
+      <div style="background:var(--white);border-radius:16px;padding:1.25rem 1.5rem;box-shadow:0 2px 12px rgba(0,0,0,0.06)">
+        <div style="font-size:11px;font-weight:700;color:var(--gray);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:0.75rem">Recommended Tools</div>
+        <div style="display:flex;flex-direction:column;gap:6px;font-size:12px">
+          <div style="display:flex;justify-content:space-between"><span style="color:var(--text);font-weight:500">WhatsApp Business API</span><span style="color:var(--green);font-weight:600">Interakt / Wati</span></div>
+          <div style="display:flex;justify-content:space-between"><span style="color:var(--text);font-weight:500">SMS + RCS</span><span style="color:var(--green);font-weight:600">Msg91 / Kaleyra</span></div>
+          <div style="display:flex;justify-content:space-between"><span style="color:var(--text);font-weight:500">Email</span><span style="color:var(--green);font-weight:600">Mailchimp / SendGrid</span></div>
+          <div style="display:flex;justify-content:space-between"><span style="color:var(--text);font-weight:500">Automation logic</span><span style="color:var(--green);font-weight:600">Zapier / Leadsquared</span></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════ -->
+<!-- SLIDE 12: CLOSE -->
+<!-- ════════════════════════════════════════════ -->
+<section class="slide s11" id="s11">
+  <div class="s11-bg"></div>
+  <div class="s11-content">
+    <div class="s11-left">
+      <h2>Ready to Build.<br><span>Ready to Scale.</span></h2>
+      <p>This plan is built for execution from Day 1 — every element is scoped, costed, and sequenced. With the right team in place, White Gold can reach 2,000 unique leads/week within 8 weeks of campaign launch.</p>
+      <div class="next-steps">
+        <div class="ns-item">
+          <div class="ns-num">1</div>
+          <div class="ns-text"><h5>Approve budget & team structure</h5><p>Confirm ad spend, brief lead response team (3–5 people internal)</p></div>
+        </div>
+        <div class="ns-item">
+          <div class="ns-num">2</div>
+          <div class="ns-text"><h5>Begin Week 1 — Infrastructure</h5><p>Tracking, landing pages, call tracking, CRM setup. Campaigns live by Week 3.</p></div>
+        </div>
+      </div>
+    </div>
+    <div class="s11-right">
+      <div class="final-stat">
+        <div class="fs-num">2,000</div>
+        <div class="fs-body"><h4>Leads per Week</h4><p>Inbound calls, web forms & WhatsApp across all 5 regions by Week 8</p></div>
+      </div>
+      <div class="final-stat">
+        <div class="fs-num">₹500–700</div>
+        <div class="fs-body"><h4>Blended CPL</h4><p>Conservative benchmark for gold buying category across 5 South Indian states</p></div>
+      </div>
+      <div class="final-stat">
+        <div class="fs-num">₹48.1L</div>
+        <div class="fs-body"><h4>Monthly Budget</h4><p>₹28.8L Google (60%) + ₹19.2L Meta (40%) + ₹11K ops</p></div>
+      </div>
+      <div class="final-stat">
+        <div class="fs-num">8 wks</div>
+        <div class="fs-body"><h4>Time to Full Scale</h4><p>Structured 4-phase ramp with clear weekly lead targets per phase</p></div>
+      </div>
+      <div class="contact-bar" style="display:flex;flex-direction:column;align-items:center;gap:8px">
+        <img src="https://whitegold.money/media/whitegold-logo-light.svg?v=20230817" alt="White Gold" style="height:30px;width:auto;opacity:0.9">
+        <p style="margin:0">whitegold.money · +91 95907 04444</p>
+        <a href="https://whitegold.money">whitegold.money</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
